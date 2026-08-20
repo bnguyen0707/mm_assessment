@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.pytest_cache/
+
+# ml-20m.zip is ~190 MB unzipped to ~900 MB — fetched, never committed.
+data/
+output/
+
+# Spark local scratch
+spark-warehouse/
+metastore_db/
+derby.log
+*.crc

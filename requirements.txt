@@ -1,0 +1,4 @@
+pyspark==3.5.1
+
+# dev only
+pytest==9.1.1
